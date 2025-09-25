@@ -1,0 +1,45 @@
+/* Result box styling (already present) */
+.result-box {
+  margin-top: 20px;
+  padding: 20px; /* slightly bigger padding */
+  border-radius: 12px;
+  background-color: #e6ffed;
+  border: 1px solid #b2f5ea;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* Result headings */
+.result-box h5 {
+  margin-bottom: 8px;
+  color: #2f855a;
+}
+
+/* Remedy text */
+.result-box p.remedy {
+  font-style: italic;
+  background-color: #f0fff4;
+  padding: 10px;
+  border-radius: 8px;
+  border-left: 4px solid #2f855a;
+}
+
+/* Severity text (already present) */
+.severity.low {
+  color: #2f855a; /* green */
+  font-weight: bold;
+}
+
+.severity.medium {
+  color: #d69e2e; /* yellow/orange */
+  font-weight: bold;
+}
+
+.severity.high {
+  color: #c53030; /* red */
+  font-weight: bold;
+}
+
+/* Optional: center result text */
+.result-box p, .result-box h5 {
+  margin: 5px 0;
+}
